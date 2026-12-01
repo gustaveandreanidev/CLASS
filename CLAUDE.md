@@ -111,3 +111,4 @@ Mettre à jour cette liste au fil des uploads.
 Infos durables à retenir (dates d'examen, consignes orales, choix faits pour un rendu, groupe de projet…). Ajouter une ligne datée à chaque nouvelle info.
 
 - 2026-12-01 — Création du repo, des dossiers par matière, renommage des 53 premiers fichiers.
+- 2026-12-01 — Capstone (Kraft Heinz / Bénédicta) : offre = mayonnaise Bénédicta riche en protéines, à côté de la recette classique. Marques déposées : logo figuratif « Protein Light » + marque de forme (pot en forme d'haltère), INPI, classe 30, au nom de H.J. Heinz France SAS. Brouillons dans `designing_and_implementing_a_new_offering_2307/rendus/` (consumer insights, data synthesis, trademark). Consignes Trademark Law résumées dans `notes/capstone_trademark_law_consignes.md`.
