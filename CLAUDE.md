@@ -112,3 +112,4 @@ Infos durables à retenir (dates d'examen, consignes orales, choix faits pour un
 
 - 2026-12-01 — Création du repo, des dossiers par matière, renommage des 53 premiers fichiers.
 - 2026-12-01 — Capstone (Kraft Heinz / Bénédicta) : offre = mayonnaise Bénédicta riche en protéines, à côté de la recette classique. Marques déposées : logo figuratif « Protein Light » + marque de forme (pot en forme d'haltère), INPI, classe 30, au nom de H.J. Heinz France SAS. Brouillons dans `designing_and_implementing_a_new_offering_2307/rendus/` (consumer insights, data synthesis, trademark). Consignes Trademark Law résumées dans `notes/capstone_trademark_law_consignes.md`.
+- 2026-12-01 — Contrôle continu Econometrics : consignes dans `econometrics_and_data_analysis_2310/notes/cc_2026-27_consignes.md`, guide SPSS pas à pas avec résultats attendus dans `rendus/cc_2026-27_guide_spss.md`. Piège repéré : `Q8revenu.ordinal` est codé par ordre alphabétique (pas ordinal).
