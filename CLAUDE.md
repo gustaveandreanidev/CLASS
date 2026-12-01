@@ -83,7 +83,12 @@ Format adapté au téléphone : réponses courtes, structurées, pas de gros tab
 
 ## Envoi par mail
 
-Un connecteur Gmail est disponible dans les sessions Claude de l'étudiant : Claude peut **créer un brouillon** ou **envoyer un mail avec pièce jointe** (25 Mo max au total) depuis le compte Gmail connecté. Par défaut, envoyer à l'étudiant lui-même ; **toujours demander confirmation** avant d'envoyer à quelqu'un d'autre (prof, groupe). Préférer créer un brouillon si l'étudiant veut relire avant envoi.
+Un connecteur Gmail est disponible dans les sessions Claude de l'étudiant : Claude peut **envoyer un mail avec pièce jointe** (25 Mo max au total) ou **créer un brouillon** depuis le compte Gmail connecté.
+
+- **Quand l'étudiant demande d'envoyer un mail, l'envoyer directement, sans demander de confirmation** (consigne explicite de l'étudiant).
+- Destinataire par défaut (si aucun n'est précisé) : l'étudiant lui-même, via l'adresse du compte Gmail connecté.
+- Créer un brouillon au lieu d'envoyer seulement si l'étudiant le demande.
+- Pièce jointe > 25 Mo : le signaler et proposer un lien Google Drive à la place.
 
 ## Git
 
