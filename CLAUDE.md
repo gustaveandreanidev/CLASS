@@ -72,7 +72,7 @@ L'étudiant uploade via l'interface web de GitHub avec les noms d'origine. **Qua
 - S'entraîner sur les annales : poser le sujet sans montrer le corrigé, puis comparer avec le corrigé.
 - Faire un planning de révision par matière (pondérer par les crédits et les dates d'examen notées dans `notes/`).
 
-Format adapté au téléphone : réponses courtes, structurées, pas de gros tableaux.
+Format adapté au téléphone : réponses courtes, structurées, pas de gros tableaux. **L'étudiant veut des réponses très synthétiques** : aller à l'essentiel, pas de longues explications.
 
 ## Rendus — ce que Claude peut faire
 
